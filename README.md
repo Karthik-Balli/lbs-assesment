@@ -1,1 +1,1 @@
-### The Live Leaderboard System
+# The Live Leaderboard System

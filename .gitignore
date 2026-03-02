@@ -1,0 +1,35 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments (Crucial!)
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment variables (Secrets)
+.env
+.flaskenv
+
+# FastAPI / Pydantic / MyPy
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.pydantic_guards/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Databases (If using SQLite)
+*.sqlite3
+*.db
+
+# OS generated files
+.DS_Store
+Thumbs.db
